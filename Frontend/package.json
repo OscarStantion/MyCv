@@ -1,0 +1,10 @@
+{
+  "name": "mycv-frontend-root",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "cd ./cvFront && npm start",
+    "build": "cd ./cvFront && npm run build",
+    "test": "cd ./cvFront && npm test"
+  }
+}

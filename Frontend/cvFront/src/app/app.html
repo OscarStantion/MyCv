@@ -1,0 +1,24 @@
+<div class="app-shell">
+  <header class="app-header">
+    <a class="brand" href="#" (click)="startTransitionThenNavigate('/')">
+      <span class="brand-dot"></span>
+      <div class="brand-text">
+        <span class="brand-name">{{ nombre }}</span>
+        <span class="brand-subtitle">{{ profesion }}</span>
+      </div>
+      </a>
+      <nav class="main-nav">
+        <a href="#" (click)="startTransitionThenNavigate('/curriculum', $event)">Currículum</a>
+        <a href="#" (click)="startTransitionThenNavigate('/proyectos', $event)">Proyectos</a>
+        <a href="#" (click)="startTransitionThenNavigate('/contacto', $event)">Contacto</a>
+      </nav>
+  </header>
+
+  <main class="main-content">
+    <div #routeContainer id="route-container" class="route-container" role="main">
+      <router-outlet></router-outlet>
+    </div>
+  </main>
+
+  <app-notification></app-notification>
+</div>
